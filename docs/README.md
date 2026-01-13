@@ -2,6 +2,8 @@
 
 基于 TextIN OCR 和 DeepSeek AI 的智能论文问答系统，展示 Agentic RAG 技术在学术文献分析中的应用。
 
+- [TextIN 网站](https://cc.co/16YSaw)
+
 ## 🌟 功能特点
 
 - **智能文档解析**: 使用 TextIN OCR 将 PDF 论文转换为结构化 Markdown
@@ -10,6 +12,8 @@
 - **流式问答**: 支持实时流式回答，提升用户体验
 - **章节高亮**: 自动高亮被选中的相关章节
 - **现代化 UI**: Grid Pattern 背景，暗色主题配黄绿配色
+
+![](../resources/webui.png)
 
 ## 🏗️ 技术架构
 
@@ -246,8 +250,8 @@ npm run preview
 4. **CORS**: 开发环境已配置代理，生产环境需要配置 CORS
 
 ## 🔗 相关链接
-
-- [TextIN API 文档](https://www.textin.com/document)
+- [TextIN 网站](https://cc.co/16YSaw)
+- [TextIN API 文档](https://docs.textin.com/xparse/overview)
 - [DeepSeek API 文档](https://platform.deepseek.com/docs)
 - [FastAPI 文档](https://fastapi.tiangolo.com/)
 - [React 文档](https://react.dev/)
@@ -264,8 +268,5 @@ MIT License
 
 - TextIN 提供强大的 OCR 解析能力
 - DeepSeek 提供高质量的 AI 问答能力
-- 所有开源项目贡献者
 
----
 
-**Built with ❤️ for TextIN PR Demo**

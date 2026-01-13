@@ -21,16 +21,26 @@ class OCRClient:
             # Submit PDF for parsing
             headers = {
                 "x-ti-app-id": self.app_id,
-                "x-ti-secret-code": self.secret_code
+                "x-ti-secret-code": self.secret_code,
+                "Content-Type": "text/plain"
             }
 
-            # Use the robot/pdf_to_markdown endpoint
+            # Set URL parameters (same as textin_example.py)
+            params = {
+                "dpi": "144",
+                "get_image": "objects",
+                "markdown_details": "1",
+                "page_count": "10",
+                "parse_mode": "auto",
+                "table_flavor": "html"
+            }
+
+            # Send URL as plain text body (not JSON)
             response = await client.post(
                 f"{self.base_url}/ai/service/v1/pdf_to_markdown",
+                params=params,
                 headers=headers,
-                json={
-                    "url": pdf_url
-                }
+                content=pdf_url.encode("utf-8")
             )
 
             if response.status_code != 200:
